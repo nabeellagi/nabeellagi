@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Nabeel Adriansyah, fullstack engineer and UI designer">
+<style>
+text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;text-anchor:middle}
+.blob{animation:drift 14s ease-in-out infinite alternate}
+.b2{animation-duration:18s;animation-direction:alternate-reverse}
+.b3{animation-duration:22s}
+@keyframes drift{from{transform:translate(-90px,-20px)}to{transform:translate(120px,35px)}}
+.wave{animation:flow 12s linear infinite}
+.w2{animation-duration:19s;animation-direction:reverse}
+@keyframes flow{to{transform:translateX(-1200px)}}
+.role{font-size:26px;fill:#c9d1ff;opacity:0;animation:show 12s ease-in-out infinite}
+@keyframes show{0%{opacity:0;transform:translateY(12px)}4%,21%{opacity:1;transform:translateY(0)}25%,100%{opacity:0;transform:translateY(-12px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.role:first-of-type{opacity:1}}
+</style>
+<defs>
+<clipPath id="c"><rect width="1200" height="320" rx="24"/></clipPath>
+<filter id="blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="55"/></filter>
+<linearGradient id="g" gradientUnits="userSpaceOnUse" x1="250" x2="950" spreadMethod="reflect">
+<stop offset="0" stop-color="#61dafb"/><stop offset="0.5" stop-color="#c084fc"/><stop offset="1" stop-color="#f9a8d4"/>
+<animate attributeName="x1" values="250;950;250" dur="8s" repeatCount="indefinite"/>
+<animate attributeName="x2" values="950;1650;950" dur="8s" repeatCount="indefinite"/>
+</linearGradient>
+</defs>
+<g clip-path="url(#c)">
+<rect width="1200" height="320" fill="#0d1026"/>
+<g filter="url(#blur)" opacity="0.6">
+<circle class="blob" cx="220" cy="80" r="130" fill="#4f46e5"/>
+<circle class="blob b2" cx="920" cy="100" r="140" fill="#db2777"/>
+<circle class="blob b3" cx="580" cy="300" r="120" fill="#0891b2"/>
+</g>
+<path class="wave" fill="#61dafb" opacity="0.18" d="M0 270 Q150 235 300 270 T600 270 T900 270 T1200 270 T1500 270 T1800 270 T2100 270 T2400 270 V320 H0Z"/>
+<path class="wave w2" fill="#c084fc" opacity="0.22" d="M0 285 Q200 315 400 285 T800 285 T1200 285 T1600 285 T2000 285 T2400 285 V320 H0Z"/>
+<text x="600" y="100" font-size="24" fill="#e6e9ff">Hi there, I'm</text>
+<text x="600" y="170" font-size="66" font-weight="800" fill="url(#g)">Nabeel Adriansyah</text>
+<text class="role" x="600" y="218" style="animation-delay:0s">Front-end focused fullstack engineer</text><text class="role" x="600" y="218" style="animation-delay:3s">UI designer</text><text class="role" x="600" y="218" style="animation-delay:6s">Web and mobile app builder</text><text class="role" x="600" y="218" style="animation-delay:9s">2D game developer</text>
+</g>
+</svg>

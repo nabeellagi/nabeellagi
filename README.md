@@ -1,15 +1,69 @@
-# 💫 About Me:
-Hi! I am Nabeel Adriansyah, front end focused fullstack software engineer + UI designer with real project experiences in making websites, mobile apps and 2d game development. <br>Main tech stack : React.js, Vite.js, Next.js, React Native, Tailwind, Kaplay.js, FastAPI.
+<div align="center">
 
+<img src="./assets/header.svg" width="100%" alt="Nabeel Adriansyah, front-end focused fullstack engineer and UI designer" />
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://instagram.com/cheese.gurty) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/nabeel-adriansyah/) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Nabeel Adriansyah) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:workydrin@gmail.com) 
+<a href="https://www.linkedin.com/in/nabeel-adriansyah/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://instagram.com/cheese.gurty"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="mailto:workydrin@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-# 💻 Tech Stack:
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white) ![Astro](https://img.shields.io/badge/astro-%232C2052.svg?style=for-the-badge&logo=astro&logoColor=white) ![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Inkscape](https://img.shields.io/badge/Inkscape-e0e0e0?style=for-the-badge&logo=inkscape&logoColor=080A13) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=nabeellagi&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=nabeellagi&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=nabeellagi&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+</div>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## 💫 About Me
+
+I'm a **front-end focused fullstack software engineer and UI designer** with real project experience in **websites, mobile apps and 2D games**.
+
+- ⚡ **Web:** React.js, Vite.js, Next.js, Tailwind
+- 📱 **Mobile:** React Native
+- 🎮 **Games:** KAPLAY.js
+- 🛠️ **Back end:** FastAPI
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## 💻 Tech Stack
+
+<div align="center">
+
+**Front end**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,vue,astro,tailwind,js,html,css" alt="react, nextjs, vite, vue, astro, tailwind, js, html, css" />
+
+**Back end and languages**
+
+<img src="https://skillicons.dev/icons?i=fastapi,python,nodejs,go,cpp,lua" alt="fastapi, python, nodejs, go, cpp, lua" />
+
+**Design, desktop and deployment**
+
+<img src="https://skillicons.dev/icons?i=figma,electron,vercel,netlify" alt="figma, electron, vercel, netlify" />
+
+**Mobile, games and more**
+
+<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+<img src="https://img.shields.io/badge/Expo-1C1E24?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
+<img src="https://img.shields.io/badge/KAPLAY.js-6A3771?style=for-the-badge" alt="KAPLAY.js" />
+<img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white" alt="React Router" />
+<img src="https://img.shields.io/badge/Chakra_UI-319795?style=for-the-badge&logo=chakraui&logoColor=white" alt="Chakra UI" />
+<img src="https://img.shields.io/badge/Inkscape-333333?style=for-the-badge&logo=inkscape&logoColor=white" alt="Inkscape" />
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.shion.dev/api?username=nabeellagi&theme=tokyonight&hide_border=true&show_icons=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=nabeellagi&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com/?user=nabeellagi&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nabeellagi/nabeellagi/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/nabeellagi/nabeellagi/output/snake.svg" width="100%" alt="Snake eating my contribution graph" />
+</picture>
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
