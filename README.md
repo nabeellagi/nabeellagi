@@ -54,15 +54,7 @@ I'm a **front-end focused fullstack software engineer and UI designer** with rea
 
 <div align="center">
 
-<img height="170" src="https://github-stats-extended.vercel.app/api?username=nabeellagi&theme=tokyonight&hide_border=true&show_icons=true" alt="GitHub stats" />
-<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nabeellagi&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" />
-
 <img src="https://streak-stats.demolab.com/?user=nabeellagi&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nabeellagi/nabeellagi/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/nabeellagi/nabeellagi/output/snake.svg" width="100%" alt="Snake eating my contribution graph" />
-</picture>
 
 </div>
 
