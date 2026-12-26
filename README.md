@@ -54,8 +54,8 @@ I'm a **front-end focused fullstack software engineer and UI designer** with rea
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.shion.dev/api?username=nabeellagi&theme=tokyonight&hide_border=true&show_icons=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=nabeellagi&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" />
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=nabeellagi&theme=tokyonight&hide_border=true&show_icons=true" alt="GitHub stats" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nabeellagi&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com/?user=nabeellagi&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
